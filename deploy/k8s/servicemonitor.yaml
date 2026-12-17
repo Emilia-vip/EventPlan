@@ -1,3 +1,4 @@
+# Övervakning: säger åt Prometheus att hämta mätvärden från backendens /metrics var 15:e sekund.
 # Gör att Prometheus (kube-prometheus-stack) skrapar /metrics från backend
 apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor

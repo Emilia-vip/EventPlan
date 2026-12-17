@@ -24,3 +24,8 @@ EXPOSE 3000
 
 # Migreringar körs av ett eget Job (npm run migrate), inte vid start av varje pod
 CMD ["node", "--import", "tsx", "src/server.ts"]
+ 
+// denna Dockerfile är för en Node.js-applikation som använder TypeScript 
+och körs i en produktionsmiljö. Den bygger först beroenden i en separat bild 
+och kopierar sedan dessa beroenden till slutbilden, vilket minskar storleken 
+på den slutliga bilden.

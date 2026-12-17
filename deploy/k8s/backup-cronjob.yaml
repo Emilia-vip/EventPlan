@@ -1,3 +1,4 @@
+# Schemalagd backup: tar en databasdump varje natt kl. 03:00 och laddar upp den till S3.
 # Daglig dump av databasen till S3.
 # Secret "eventplan-db" ger lösenordet till Postgres, Secret "eventplan-s3" ger AWS-credentials.
 apiVersion: batch/v1

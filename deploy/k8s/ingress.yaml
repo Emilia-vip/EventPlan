@@ -1,3 +1,4 @@
+# Vägen in från internet: Traefik routar api.<domän> till backend och cdn.<domän> till frontend, med HTTPS.
 # Traefik (standard i k3s) terminerar TLS och balanserar trafik över alla backend-pods.
 # api.<domän> går till backend, cdn.<domän> till de statiska filerna.
 apiVersion: networking.k8s.io/v1

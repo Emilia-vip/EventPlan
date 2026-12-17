@@ -1,3 +1,4 @@
+# Skapar namespacet "eventplan", en egen avdelning i klustret där alla andra resurser hamnar.
 apiVersion: v1
 kind: Namespace
 metadata:

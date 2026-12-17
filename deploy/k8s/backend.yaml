@@ -1,3 +1,4 @@
+# API:t: backend-poddar (2–6) med Service, PodDisruptionBudget och autoscaling (HPA) vid hög CPU-last.
 apiVersion: apps/v1
 kind: Deployment
 metadata:

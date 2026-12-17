@@ -1,3 +1,4 @@
+# Webbsidan: 2 frontend-poddar (nginx med React-appen) och en Service som skickar trafik till dem.
 apiVersion: apps/v1
 kind: Deployment
 metadata:

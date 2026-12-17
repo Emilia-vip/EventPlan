@@ -1,3 +1,4 @@
+# Databasen: Postgres som StatefulSet med egen disk (5 GB) och en Service så att backend når den på postgres:5432.
 # Postgres i klustret. Lösenordet kommer från Secret "eventplan-db" (skapas i CI, se README).
 apiVersion: v1
 kind: Service
