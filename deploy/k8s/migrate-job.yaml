@@ -1,3 +1,4 @@
+# Engångsjobb som skapar/uppdaterar databastabellerna och admin-kontot. Körs före varje deploy.
 # Körs före varje deploy (CI väntar på att den blir klar). Migreringar är idempotenta.
 apiVersion: batch/v1
 kind: Job
